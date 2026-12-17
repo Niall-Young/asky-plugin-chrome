@@ -17,6 +17,8 @@
 
 输入 `bm` 加空格搜索书签，或输入 `st` 加空格搜索已打开的普通窗口标签页。主搜索也会匹配标签页。请开启 Chrome 数据来源，并按需授予书签文件夹与自动化权限。不搜索无痕标签页或浏览历史。
 
+如果旧版 Asky 已内置书签或标签页搜索，请先升级到插件列表中包含此功能的版本。启用插件后可继续使用原有的关键词和快捷键。
+
 在插件设置中可以修改关键词和快捷键。[规则文件](rules.json) 提供默认关键词和检索别名，Asky 负责原生操作和权限管理。
 
 <a href="#top">返回顶部 ↑</a>
@@ -27,6 +29,8 @@
 In a compatible build of [Asky](https://github.com/Niall-Young/Asky), install and enable **Google Chrome** in Settings › Plugins.
 
 Use `bm` followed by a space for bookmarks and `st` followed by a space for open tabs. Main search also matches tabs. Enable the Chrome data source and grant folder and automation access as needed. Incognito tabs and browsing history are excluded.
+
+If your version of Asky has built-in bookmark or tab search, upgrade to a version that lists this plugin before installing it. Your saved keywords and shortcuts apply again when you enable the plugin.
 
 Customize keywords and shortcuts in the plugin settings. The [rules file](rules.json) supplies default keywords and search aliases. Asky handles native actions and permissions.
 
