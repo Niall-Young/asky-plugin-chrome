@@ -1,0 +1,25 @@
+{
+  "commands": {
+    "bookmark": {
+      "keyword": "bm",
+      "aliases": [
+        "bookmark",
+        "bookmarks",
+        "search bookmarks",
+        "chrome bookmarks",
+        "书签"
+      ]
+    },
+    "tabs": {
+      "keyword": "st",
+      "aliases": [
+        "tab",
+        "tabs",
+        "chrome tabs",
+        "search tabs",
+        "open tabs",
+        "标签页"
+      ]
+    }
+  }
+}

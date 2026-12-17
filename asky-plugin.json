@@ -1,0 +1,8 @@
+{
+  "id": "asky-chrome",
+  "name": "Google Chrome",
+  "version": "1.0.0",
+  "apiVersion": 3,
+  "entry": "rules.json",
+  "tools": []
+}
